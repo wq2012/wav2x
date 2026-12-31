@@ -1,0 +1,74 @@
+cff-version: 1.2.0
+message: If you use wav2x in your research, please cite the accompanying papers.
+title: 'wav2x: Lightweight Python Package for Spoken Language ID, Speaker Recognition, and Audio Representation'
+version: 0.1.0
+license: Apache-2.0
+repository-code: https://github.com/wq2012/wav2x
+authors:
+- &id001
+  family-names: Wang
+  given-names: Quan
+  email: quanw@google.com
+  orcid: https://orcid.org/0000-0001-5483-0243
+keywords:
+- language identification
+- speaker recognition
+- Conformer
+- d-vector
+- audio
+preferred-citation:
+  type: conference-paper
+  title: Attentive Temporal Pooling for Conformer-based Streaming Language Identification in Long-form
+    Speech
+  authors:
+  - *id001
+  - family-names: Yu
+    given-names: Yang
+  - family-names: Pelecanos
+    given-names: Jason
+  - family-names: Huang
+    given-names: Yiling
+  - family-names: Lopez Moreno
+    given-names: Ignacio
+  collection-title: 'Proc. Odyssey: The Speaker and Language Recognition Workshop'
+  year: 2022
+  url: https://arxiv.org/abs/2202.12163
+  identifiers:
+  - type: other
+    value: arXiv:2202.12163
+    description: arXiv e-print
+references:
+- type: conference-paper
+  title: Parameter-Free Attentive Scoring for Speaker Verification
+  authors:
+  - family-names: Pelecanos
+    given-names: Jason
+  - *id001
+  - family-names: Huang
+    given-names: Yiling
+  - family-names: Lopez Moreno
+    given-names: Ignacio
+  collection-title: 'Proc. Odyssey: The Speaker and Language Recognition Workshop'
+  year: 2022
+  url: https://arxiv.org/abs/2203.05642
+  identifiers:
+  - type: other
+    value: arXiv:2203.05642
+    description: arXiv e-print
+- type: conference-paper
+  title: 'SpeakerStew: Scaling to Many Languages with a Triaged Multilingual Text-Dependent and Text-Independent
+    Speaker Verification System'
+  authors:
+  - family-names: Chojnacka
+    given-names: Roza
+  - family-names: Pelecanos
+    given-names: Jason
+  - *id001
+  - family-names: Lopez Moreno
+    given-names: Ignacio
+  collection-title: Proc. Interspeech 2021
+  start: 1064
+  end: 1068
+  year: 2021
+  doi: 10.21437/Interspeech.2021-646
+  url: https://arxiv.org/abs/2104.02125
